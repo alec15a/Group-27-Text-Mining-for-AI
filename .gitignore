@@ -1,0 +1,20 @@
+# Python / Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Data and models: share links in data/README.md instead of committing files
+data/*
+!data/README.md
+!data/*.py
+*.zip
+*.gz
+*.bin
+*.pt
+*.safetensors
+outputs/
+runs/
+cache_dir/
+
+# OS
+.DS_Store
