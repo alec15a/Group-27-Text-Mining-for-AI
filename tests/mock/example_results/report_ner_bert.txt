@@ -1,0 +1,26 @@
+ENTITY LEVEL (seqeval)
+              precision    recall  f1-score   support
+
+         LOC      1.000     1.000     1.000         3
+        MISC      1.000     1.000     1.000         2
+         ORG      1.000     1.000     1.000         3
+         PER      1.000     1.000     1.000         3
+
+   micro avg      1.000     1.000     1.000        11
+   macro avg      1.000     1.000     1.000        11
+weighted avg      1.000     1.000     1.000        11
+
+TOKEN LEVEL (entity labels only)
+              precision    recall  f1-score   support
+
+       B-LOC      1.000     1.000     1.000         3
+      B-MISC      1.000     1.000     1.000         2
+       B-ORG      1.000     1.000     1.000         3
+       B-PER      1.000     1.000     1.000         3
+      I-MISC      1.000     1.000     1.000         3
+       I-ORG      1.000     1.000     1.000         1
+       I-PER      1.000     1.000     1.000         2
+
+   micro avg      1.000     1.000     1.000        17
+   macro avg      1.000     1.000     1.000        17
+weighted avg      1.000     1.000     1.000        17

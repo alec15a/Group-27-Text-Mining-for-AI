@@ -1,0 +1,9 @@
+              precision    recall  f1-score   support
+
+        book      0.000     0.000     0.000         3
+       movie      0.000     0.000     0.000         2
+      sports      1.000     1.000     1.000         3
+
+   micro avg      1.000     0.375     0.545         8
+   macro avg      0.333     0.333     0.333         8
+weighted avg      0.375     0.375     0.375         8

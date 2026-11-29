@@ -1,0 +1,9 @@
+id,prediction,gold,text
+1,positive,positive,"I loved every page of this novel, the ending made me cry."
+2,negative,negative,The film was two hours of my life I will never get back.
+3,negative,neutral,The match starts at eight tonight.
+4,positive,positive,"What a goal by Messi, absolutely brilliant!"
+5,positive,negative,The author spends too long on boring details.
+6,neutral,neutral,The sequel is released in cinemas next Friday.
+7,negative,negative,"Arsenal lost again, this team is a disaster."
+8,negative,positive,Harry Potter is still my favourite series.

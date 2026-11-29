@@ -1,0 +1,9 @@
+id,prediction,gold,text,compound
+1,positive,positive,"I loved every page of this novel, the ending made me cry.",0.5307
+2,neutral,negative,The film was two hours of my life I will never get back.,0.0
+3,neutral,neutral,The match starts at eight tonight.,0.0
+4,positive,positive,"What a goal by Messi, absolutely brilliant!",0.6581
+5,negative,negative,The author spends too long on boring details.,-0.3182
+6,neutral,neutral,The sequel is released in cinemas next Friday.,0.0
+7,negative,negative,"Arsenal lost again, this team is a disaster.",-0.7506
+8,neutral,positive,Harry Potter is still my favourite series.,0.0

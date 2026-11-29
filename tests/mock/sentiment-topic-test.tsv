@@ -1,0 +1,9 @@
+sentence_id	sentence	sentiment	topic
+1	I loved every page of this novel, the ending made me cry.	positive	book
+2	The film was two hours of my life I will never get back.	negative	movie
+3	The match starts at eight tonight.	neutral	sports
+4	What a goal by Messi, absolutely brilliant!	positive	sports
+5	The author spends too long on boring details.	negative	book
+6	The sequel is released in cinemas next Friday.	neutral	movie
+7	Arsenal lost again, this team is a disaster.	negative	sports
+8	Harry Potter is still my favourite series.	positive	book

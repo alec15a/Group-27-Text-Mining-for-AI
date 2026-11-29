@@ -1,0 +1,34 @@
+system,sentence,entity,gold,pred,kind,sentence_text
+bert,1,Messi,PER,PER,correct,Messi scored for Barcelona in Madrid .
+bert,1,Madrid,LOC,LOC,correct,Messi scored for Barcelona in Madrid .
+bert,1,Barcelona,ORG,ORG,correct,Messi scored for Barcelona in Madrid .
+bert,2,John,PER,PER,correct,I watched The Dark Knight with John yesterday .
+bert,2,The Dark Knight,MISC,MISC,correct,I watched The Dark Knight with John yesterday .
+bert,3,Emirates,LOC,LOC,correct,Arsenal lost to Manchester United at the Emirates .
+bert,3,Arsenal,ORG,ORG,correct,Arsenal lost to Manchester United at the Emirates .
+bert,3,Manchester United,ORG,ORG,correct,Arsenal lost to Manchester United at the Emirates .
+bert,4,Edinburgh,LOC,LOC,correct,J. K. Rowling wrote Harry Potter in Edinburgh .
+bert,4,J. K. Rowling,PER,PER,correct,J. K. Rowling wrote Harry Potter in Edinburgh .
+bert,4,Harry Potter,MISC,MISC,correct,J. K. Rowling wrote Harry Potter in Edinburgh .
+crf,1,Messi,PER,PER,correct,Messi scored for Barcelona in Madrid .
+crf,1,Madrid,LOC,LOC,correct,Messi scored for Barcelona in Madrid .
+crf,1,Barcelona,ORG,ORG,correct,Messi scored for Barcelona in Madrid .
+crf,2,John,PER,PER,correct,I watched The Dark Knight with John yesterday .
+crf,2,The Dark Knight,MISC,PER,type,I watched The Dark Knight with John yesterday .
+crf,3,Emirates,LOC,ORG,type,Arsenal lost to Manchester United at the Emirates .
+crf,3,Arsenal,ORG,ORG,correct,Arsenal lost to Manchester United at the Emirates .
+crf,3,Manchester United,ORG,ORG,correct,Arsenal lost to Manchester United at the Emirates .
+crf,4,Edinburgh,LOC,LOC,correct,J. K. Rowling wrote Harry Potter in Edinburgh .
+crf,4,J. K. Rowling,PER,PER,correct,J. K. Rowling wrote Harry Potter in Edinburgh .
+crf,4,Harry Potter,MISC,PER,type,J. K. Rowling wrote Harry Potter in Edinburgh .
+spacy,1,Messi,PER,PER,correct,Messi scored for Barcelona in Madrid .
+spacy,1,Madrid,LOC,LOC,correct,Messi scored for Barcelona in Madrid .
+spacy,1,Barcelona,ORG,LOC,type,Messi scored for Barcelona in Madrid .
+spacy,2,John,PER,PER,correct,I watched The Dark Knight with John yesterday .
+spacy,2,The Dark Knight,MISC,-,missed,I watched The Dark Knight with John yesterday .
+spacy,3,Emirates,LOC,LOC,correct,Arsenal lost to Manchester United at the Emirates .
+spacy,3,Arsenal,ORG,-,missed,Arsenal lost to Manchester United at the Emirates .
+spacy,3,Manchester United,ORG,PER,type,Arsenal lost to Manchester United at the Emirates .
+spacy,4,Edinburgh,LOC,LOC,correct,J. K. Rowling wrote Harry Potter in Edinburgh .
+spacy,4,J. K. Rowling,PER,PER,correct,J. K. Rowling wrote Harry Potter in Edinburgh .
+spacy,4,Harry Potter,MISC,PER,type,J. K. Rowling wrote Harry Potter in Edinburgh .

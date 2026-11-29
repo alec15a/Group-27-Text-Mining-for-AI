@@ -1,0 +1,14 @@
+task,system,n,macro_P,macro_R,macro_F1,accuracy,entity_macro_F1,entity_micro_F1,note
+ner,bert,34,1.000,1.000,1.000,1.000,1.000,1.000,
+ner,crf,34,0.550,0.667,0.582,0.824,0.602,0.727,
+ner,spacy,34,0.264,0.429,0.325,0.735,0.402,0.600,
+sentiment,roberta,8,1.000,1.000,1.000,1.000,,,
+sentiment,vader,8,0.833,0.778,0.756,0.750,,,
+sentiment,svm-tweeteval,8,0.806,0.778,0.719,0.750,,,
+sentiment,svm-airline,8,0.722,0.611,0.635,0.625,,,
+sentiment,nb-tweeteval,8,0.700,0.611,0.583,0.625,,,
+sentiment,majority,8,0.125,0.333,0.182,0.375,,,always 'negative'
+topic,zeroshot,8,1.000,1.000,1.000,1.000,,,
+topic,svm,8,0.333,0.333,0.333,0.375,,,
+topic,nb,8,0.250,0.333,0.286,0.375,,,
+topic,majority,8,0.125,0.333,0.182,0.375,,,always 'book'

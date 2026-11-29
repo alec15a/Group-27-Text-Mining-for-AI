@@ -1,0 +1,9 @@
+id,gold,text,nb-tweeteval,roberta,svm-airline,svm-tweeteval,vader,vader_compound,n_wrong
+2,negative,The film was two hours of my life I will never get back.,positive,negative,negative,positive,neutral,0.0,3
+5,negative,The author spends too long on boring details.,neutral,negative,positive,neutral,negative,-0.3182,3
+8,positive,Harry Potter is still my favourite series.,positive,positive,negative,positive,neutral,0.0,2
+3,neutral,The match starts at eight tonight.,neutral,neutral,negative,neutral,neutral,0.0,1
+6,neutral,The sequel is released in cinemas next Friday.,positive,neutral,neutral,neutral,neutral,0.0,1
+1,positive,"I loved every page of this novel, the ending made me cry.",positive,positive,positive,positive,positive,0.5307,0
+4,positive,"What a goal by Messi, absolutely brilliant!",positive,positive,positive,positive,positive,0.6581,0
+7,negative,"Arsenal lost again, this team is a disaster.",negative,negative,negative,negative,negative,-0.7506,0

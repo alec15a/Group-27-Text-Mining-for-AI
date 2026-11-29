@@ -1,0 +1,9 @@
+id,gold,text,nb,svm,zeroshot,n_wrong
+1,book,"I loved every page of this novel, the ending made me cry.",sci/tech,sci/tech,book,2
+2,movie,The film was two hours of my life I will never get back.,world,world,movie,2
+5,book,The author spends too long on boring details.,sci/tech,world,book,2
+6,movie,The sequel is released in cinemas next Friday.,sci/tech,world,movie,2
+8,book,Harry Potter is still my favourite series.,sports,world,book,2
+3,sports,The match starts at eight tonight.,sports,sports,sports,0
+4,sports,"What a goal by Messi, absolutely brilliant!",sports,sports,sports,0
+7,sports,"Arsenal lost again, this team is a disaster.",sports,sports,sports,0
